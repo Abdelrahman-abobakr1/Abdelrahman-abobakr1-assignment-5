@@ -1,0 +1,144 @@
+@media (max-width: 1280px) {
+    .sidebar-container {
+        width: 7%;
+        right: 0%;
+        left: 0%;
+    }
+
+    .sidebar-container h3,
+    .sidebar-container p {
+        display: none;
+    }
+
+    .transactions,
+    .Budgets,
+    .savings,
+    .m-payments {
+        padding-right: 0%;
+    }
+
+    .second-section-img {
+        min-width: 30px;
+        margin-right: 1%;
+    }
+
+    .mainpage {
+        padding-right: 0%;
+    }
+
+    .h-img {
+        min-width: 40px;
+        padding-inline: 0px;
+    }
+
+    .money-s,
+    .Deposit-money,
+    .pay-bill,
+    .investments {
+        padding-inline: 1px;
+    }
+
+    .sidebar-third-section img {
+        min-width: 20px;
+        margin-right: 1%;
+    }
+
+    .container {
+        right: 7%;
+        width: calc(100% - 7%);
+        padding: 18px 24px;
+        gap: 18px;
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-areas:
+            "main-dash main-dash main-dash main-dash main-dash main-dash"
+            "left-child-dash left-child-dash middle-child-dash middle-child-dash right-child-dash right-child-dash"
+            "monthly-payments-card monthly-payments-card monthly-payments-card Income-versus-expenses-card Income-versus-expenses-card Income-versus-expenses-card"
+            "recent-transactions-table recent-transactions-table recent-transactions-table recent-transactions-table recent-transactions-table recent-transactions-table"
+            "recent-activities-card recent-activities-card recent-activities-card Account-summary-card Account-summary-card Account-summary-card"
+            "Budget-overview-card Budget-overview-card Budget-overview-card paymen-methods-card paymen-methods-card paymen-methods-card"
+    }
+
+    .main-dash-left-content h1 {
+        font-size: 28px;
+    }
+
+    .main-dash-left-content p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .sidebar-container {
+        display: none;
+    }
+
+    .sidebar-container h3,
+    .sidebar-container p {
+        display: none;
+    }
+
+    .container {
+        right: 0%;
+        left: 0%;
+        margin: auto;
+        max-width: 100%;
+        padding: 16px;
+        gap: 16px;
+        grid-template-columns: auto;
+        grid-template-areas:
+            "main-dash"
+            "left-child-dash"
+            "middle-child-dash"
+            "right-child-dash"
+            "monthly-payments-card"
+            "recent-transactions-table"
+            "recent-activities-card"
+            "Budget-overview-card"
+            "paymen-methods-card"
+            "Income-versus-expenses-card"
+            "Account-summary-card";
+    }
+
+    .main-dash-left-content h1 {
+        font-size: 26px;
+    }
+
+    .main-dash-left-content p {
+        font-size: 13px;
+    }
+
+    .Income-versus-expenses-card {
+        padding: 15px;
+    }
+
+    .weeks-container {
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .income-first-week-color,
+    .income-second-week-color,
+    .income-third-week-color,
+    .income-forth-week-color,
+    .expenses-first-week-color,
+    .expenses-second-week-color,
+    .expenses-third-week-color,
+    .expenses-forth-week-color {
+        width: 16px;
+        margin-inline: 2px;
+    }
+
+    .first-week-content,
+    .second-week-content,
+    .third-week-content,
+    .forth-week-content {
+        font-size: 11px;
+    }
+
+    .income-content,
+    .expenses-content {
+        margin-top: 20px;
+        font-size: 11px;
+    }
+}
